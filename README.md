@@ -1,11 +1,7 @@
 <div align="center">
 <img src="assets/universe.svg" width="100%" alt="Leisha Choudhary — illustrated developer workspace" />
 
-<a href="https://github.com/L-eisha"><img src="https://avatars.githubusercontent.com/u/183520920?v=4" width="100" alt="Leisha Choudhary"/></a>
-
-**Computer Science undergraduate · Artificial Intelligence · Software Development · Technical Leadership**
-
-[Explore my repositories](https://github.com/L-eisha?tab=repositories) · [Contact me](mailto:leishachoudhary121@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leisha-choudhary-22b89a325/) [![Email](https://img.shields.io/badge/Contact_me-6945A8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leishachoudhary121@gmail.com)
 
 </div>
 
@@ -74,4 +70,4 @@ My open-source journey includes contributing to collaborative software projects 
 
 I am interested in collaborating on artificial intelligence applications, immersive web development, open-source software and student-led technical initiatives.
 
-[Email me](mailto:leishachoudhary121@gmail.com) · [Explore my GitHub profile](https://github.com/L-eisha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leisha-choudhary-22b89a325/) [![Email](https://img.shields.io/badge/Contact_me-6945A8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leishachoudhary121@gmail.com)
